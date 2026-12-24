@@ -1,5 +1,4 @@
-# sup, i
-
+# sup, how's it goin
 
 wanna contact me?
 
@@ -9,4 +8,5 @@ wanna contact me?
 [![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/thek4rs/)
 
 currently working on:
+
 • whatever really idrk
